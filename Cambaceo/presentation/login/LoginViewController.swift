@@ -7,6 +7,8 @@
 //
 
 import UIKit
+import IQKeyboardManagerSwift
+
 
 class LoginViewController: BaseViewController {
 
@@ -20,6 +22,9 @@ class LoginViewController: BaseViewController {
     override func viewDidLoad() {
         set(viewModel: viewModel)
         super.viewDidLoad()
+
+        txtUsername.keyboardToolbar.doneBarButton.setTarget(self, action: #selector(doneButtonClicked))
+
         
         btnLogin.rx.tap.subscribe(onNext: {
             self.validateLogin()
@@ -35,7 +40,12 @@ class LoginViewController: BaseViewController {
         }).disposed(by: disposeBag)
         
     }
-    
+
+    @objc func doneButtonClicked(_ textField: UITextField) {
+        
+        print("done click ")
+    }
+
     func validateLogin() {
         self.viewModel.validateLogin(username: self.txtUsername.text ?? "", password: self.txtPassword.text ?? "")
     }

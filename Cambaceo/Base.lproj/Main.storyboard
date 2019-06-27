@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14113" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="pW3-gi-Lbn">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="pW3-gi-Lbn">
     <device id="retina4_0" orientation="portrait">
         <adaptation id="fullscreen"/>
     </device>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14088"/>
-        <capability name="Navigation items with more than one left or right bar item" minToolsVersion="7.0"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
@@ -23,7 +22,7 @@
                                 <rect key="frame" x="40" y="200" width="240" height="30"/>
                                 <nil key="textColor"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                <textInputTraits key="textInputTraits"/>
+                                <textInputTraits key="textInputTraits" keyboardAppearance="light" textContentType="username"/>
                             </textField>
                             <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="MCs-FB-i3n">
                                 <rect key="frame" x="40" y="250" width="240" height="30"/>
@@ -139,7 +138,7 @@
                                         </constraints>
                                     </view>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Objetivo" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JAC-JA-LuD">
-                                        <rect key="frame" x="20" y="11" width="50" height="13.5"/>
+                                        <rect key="frame" x="20" y="11.5" width="50" height="13.5"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="50" id="GL8-OJ-JPh"/>
                                         </constraints>
@@ -148,7 +147,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Avance" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nyL-9e-a75">
-                                        <rect key="frame" x="136" y="12" width="50" height="13.5"/>
+                                        <rect key="frame" x="136" y="11.5" width="50" height="13.5"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="50" id="Wup-hH-UIo"/>
                                         </constraints>
@@ -157,7 +156,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5VF-T8-asA">
-                                        <rect key="frame" x="78" y="18.5" width="42" height="0.0"/>
+                                        <rect key="frame" x="78" y="18" width="42" height="0.0"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
@@ -277,7 +276,7 @@
                                 <rect key="frame" x="0.0" y="0.0" width="320" height="800"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="43057095" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tE2-G6-Is6">
-                                        <rect key="frame" x="104" y="15.5" width="200" height="14.5"/>
+                                        <rect key="frame" x="104" y="16" width="200" height="14.5"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
@@ -303,7 +302,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre completo del" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WK8-gy-Y13">
-                                        <rect key="frame" x="104" y="38.5" width="200" height="14.5"/>
+                                        <rect key="frame" x="104" y="38" width="200" height="14.5"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
@@ -336,7 +335,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="100.0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ML6-Oy-jJV">
-                                        <rect key="frame" x="104" y="89.5" width="60" height="14.5"/>
+                                        <rect key="frame" x="104" y="89" width="60" height="14.5"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="60" id="CZn-8y-Esk"/>
                                         </constraints>
@@ -363,7 +362,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="POTENCIAL:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jhj-pp-TAC">
-                                        <rect key="frame" x="172" y="69" width="80" height="13.5"/>
+                                        <rect key="frame" x="172" y="68.5" width="80" height="13.5"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="80" id="cfA-iQ-V0p"/>
                                         </constraints>
@@ -372,7 +371,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="100.0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XCd-hP-vci">
-                                        <rect key="frame" x="260" y="68.5" width="60" height="14.5"/>
+                                        <rect key="frame" x="260" y="68" width="60" height="14.5"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="60" id="oij-Tb-CMh"/>
                                         </constraints>
@@ -408,7 +407,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="RESULTADO:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OB5-Kf-4Mw">
-                                        <rect key="frame" x="16" y="141" width="80" height="13.5"/>
+                                        <rect key="frame" x="16" y="140.5" width="80" height="13.5"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="80" id="3bF-po-0xI"/>
                                         </constraints>
@@ -426,13 +425,13 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="resultado texto" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eja-fX-LOR">
-                                        <rect key="frame" x="104" y="141" width="200" height="14.5"/>
+                                        <rect key="frame" x="104" y="140" width="200" height="14.5"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="DATOS DE CONTACTO" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Cfg-mc-zUw">
-                                        <rect key="frame" x="16" y="179.5" width="288" height="24"/>
+                                        <rect key="frame" x="16" y="178.5" width="288" height="24"/>
                                         <color key="backgroundColor" red="0.20280131700000001" green="0.46697336439999998" blue="0.4196005464" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="24" id="3Ts-W6-sfL"/>
@@ -442,7 +441,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="2J2-fs-WBF">
-                                        <rect key="frame" x="16" y="227.5" width="288" height="414"/>
+                                        <rect key="frame" x="16" y="226.5" width="288" height="414"/>
                                         <subviews>
                                             <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Nombres" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="bZW-HV-HIU">
                                                 <rect key="frame" x="0.0" y="0.0" width="288" height="30"/>
@@ -703,7 +702,7 @@
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="40567845" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2WT-Jo-lGI">
-                                                    <rect key="frame" x="4" y="9.5" width="52" height="12"/>
+                                                    <rect key="frame" x="4" y="10" width="52" height="12"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" constant="52" id="tYf-Oh-xEz"/>
                                                     </constraints>
@@ -712,13 +711,13 @@
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Raul Jose Ruiz diaz" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="f1z-D8-qRF">
-                                                    <rect key="frame" x="60" y="9.5" width="120" height="12"/>
+                                                    <rect key="frame" x="60" y="10" width="120" height="12"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="10"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="989898677" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5Hz-SM-egd">
-                                                    <rect key="frame" x="256" y="9.5" width="60" height="12"/>
+                                                    <rect key="frame" x="256" y="10" width="60" height="12"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" constant="60" id="O5f-ql-5Wc"/>
                                                     </constraints>
@@ -727,7 +726,7 @@
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Investigacion" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CCG-Bn-rOh">
-                                                    <rect key="frame" x="184" y="9.5" width="68" height="12"/>
+                                                    <rect key="frame" x="184" y="10" width="68" height="12"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" constant="68" id="UGM-zj-jv7"/>
                                                     </constraints>
